@@ -1,5 +1,7 @@
 # ArgoCD Cluster Addons Management - V2
 
+> I'm now building [Sharko](https://github.com/MoranWeissman/sharko), a server with an API, CLI and UI for managing add-ons across clusters with ArgoCD. It grew out of this repo.
+
 A scalable, production-grade GitOps solution for managing Kubernetes addons across multiple clusters using ArgoCD ApplicationSets, External Secrets Operator, and Helm. Supports both **AWS (EKS)** and **GCP (GKE)** clusters.
 
 > **V2** is a complete rewrite of the [original V1 solution](#whats-new-in-v2). If you're looking for V1, see the [`v1` tag](../../tree/v1).
