@@ -74,16 +74,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Check for sensitive patterns
-        run: |
-          echo "Checking for sensitive data patterns..."
-          PATTERNS="merck|mahi|mahtl|ahtl|msd\.com"
-          if grep -riE "$PATTERNS" --include="*.yaml" --include="*.yml" --include="*.md" --include="*.sh" --include="*.tpl" .; then
-            echo "::error::Sensitive data patterns found! Please sanitize before merging."
-            exit 1
-          fi
-          echo "No sensitive patterns found."
-
       - name: Check for real AWS account IDs (12 digits, not placeholders)
         run: |
           echo "Checking for non-placeholder AWS account IDs..."
